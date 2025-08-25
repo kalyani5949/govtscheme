@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration </title>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+    
+ <header>
+    <div class="top-bar">
+    <span><i class="fas fa-globe"></i> English <i class="fas fa-angle-down"></i></span>
+      <span>♿ Accessibility</span>
+     <a href="contact.html" style="text-decoration: none; color: inherit;">
+  <span>💬 Contact Us</span>
+</a>
+    </div>
+    <nav class="navbar">
+      <div class="logo">
+        🏛️ <div class="logo-text">
+          <strong>Gov Schemes Portal</strong><br />
+          Ministry of Citizen Welfare
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a  href="index.html">Home</a></li>
+        <li><a href="schemes.html">Schemes</a></li>
+        <li><a href="registration.html" class="active">Register Application</a></li>
+      </ul>
+    <div class="nav-icons">
+  <i class="fas fa-search"></i>
+  <i class="fas fa-calendar-alt"></i>
+  <div class="notification-icon">
+    <i class="fas fa-bell"></i>
+    <span class="badge">3</span>
+  </div>
+  <a href="#">
+  <img src="https://luxurylondon.co.uk/wp-content/uploads/2025/03/LARA-PULVER-c-Joseph-Sinclair-4.jpg" alt="Register" class="register-img-btn" />
+</a>
+</div>
+    </nav>
+  </header>
+  
+
+  <h2 class="reg-form-title">Registration Form</h2>
+
+<div class="reg-form-container">
+  <div class="reg-form-header">
+    Create an account to apply for government schemes and subsidies
+  </div>
+
+  <div class="reg-form-stepper">
+    <div class="reg-form-step active">
+      <div class="reg-form-circle">1</div>
+      Personal Details
+      <div class="reg-form-underline active"></div>
+    </div>
+    <div class="reg-form-step inactive">
+      <div class="reg-form-circle">2</div>
+      Identity Verification
+      <div class="reg-form-underline inactive"></div>
+    </div>
+    <div class="reg-form-step inactive">
+      <div class="reg-form-circle">3</div>
+      Confirmation
+      <div class="reg-form-underline inactive"></div>
+    </div>
+  </div>
+
+  <form class="reg-form-form">
+     <div class="reg-form-step-section" data-step="1">
+    <div class="reg-form-group">
+      <label for="fullname" class="reg-form-label">Full Name <span class="reg-form-required">*</span></label>
+      <input type="text" id="fullname" name="fullname" class="reg-form-input" placeholder="Enter your full name" required />
+    </div>
+
+    <div class="reg-form-group">
+      <label for="dob" class="reg-form-label">Date of Birth <span class="reg-form-required">*</span></label>
+      <input type="date" id="dob" name="dob" class="reg-form-input" placeholder="mm/dd/yyyy" required />
+    </div>
+
+    <div class="reg-form-group">
+      <label for="gender" class="reg-form-label">Gender <span class="reg-form-required">*</span></label>
+      <select id="gender" name="gender" class="reg-form-select" required>
+        <option value="" disabled selected>Select your gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div class="reg-form-group">
+      <label for="mobile" class="reg-form-label">Mobile Number <span class="reg-form-required">*</span></label>
+      <input type="text" id="mobile" name="mobile" class="reg-form-input" placeholder="Enter 10-digit mobile number" maxlength="10" required />
+      <div class="reg-form-note">We will send an OTP to verify this number</div>
+    </div>
+
+    <div class="reg-form-group">
+      <label for="email" class="reg-form-label">Email Address <span class="reg-form-required">*</span></label>
+      <input type="email" id="email" name="email" class="reg-form-input" placeholder="Enter your email address" required />
+    </div>
+
+    <div class="reg-form-group">
+      <label for="category" class="reg-form-label">Category <span class="reg-form-required">*</span></label>
+      <select id="category" name="category" class="reg-form-select" required>
+        <option value="" disabled selected>Select your category</option>
+        <option value="general">General</option>
+        <option value="sc">SC</option>
+        <option value="st">ST</option>
+        <option value="obc">OBC</option>
+      </select>
+    </div>
+
+    <div class="reg-form-group full-width">
+      <label for="address" class="reg-form-label">Address <span class="reg-form-required">*</span></label>
+      <textarea id="address" name="address" class="reg-form-textarea" placeholder="Enter your complete address" required></textarea>
+    </div>
+
+    <div class="reg-form-group">
+      <label for="state" class="reg-form-label">State <span class="reg-form-required">*</span></label>
+      <select id="state" name="state" class="reg-form-select" required>
+        <option value="" disabled selected>Select your state</option>
+        <option value="state1">State 1</option>
+        <option value="state2">State 2</option>
+        <option value="state3">State 3</option>
+      </select>
+    </div>
+
+    <div class="reg-form-group">
+      <label for="pincode" class="reg-form-label">PIN Code <span class="reg-form-required">*</span></label>
+      <input type="text" id="pincode" name="pincode" class="reg-form-input" placeholder="Enter 6-digit PIN code" maxlength="6" required />
+    </div>
+
+<div class="reg-form-button-container">
+      <button type="button" class="reg-form-btn-next" id="nextToStep2">
+        Next: Identity Verification &gt;
+      </button>
+    </div>
+  </div>
+
+
+  <div class="reg-form-step-section" data-step="2" style="display: none;">
+  <h3 class="reg-form-title">Identity Verification</h3>
+
+  <div class="reg-form-group">
+    <label for="aadhaar" class="reg-form-label">Aadhaar Number <span class="reg-form-required">*</span></label>
+   <input
+  type="text"
+  id="aadhaar"
+  name="aadhaar"
+  class="reg-form-input"
+  placeholder="Enter 12-digit Aadhaar number"
+  maxlength="12"
+  pattern="\d{12}"
+  title="Aadhaar number must be exactly 12 digits"
+  required
+/>
+  </div>
+
+  <div class="reg-form-group">
+    <label for="pan" class="reg-form-label">PAN Number</label>
+    <input type="text" id="pan" name="pan" class="reg-form-input" placeholder="Enter PAN number (optional)" maxlength="10" />
+  </div>
+
+  <div class="reg-form-group">
+    <label for="idType" class="reg-form-label">ID Type <span class="reg-form-required">*</span></label>
+    <select id="idType" name="idType" class="reg-form-select" required>
+      <option value="" disabled selected>Select ID type</option>
+      <option value="voter">Voter ID</option>
+      <option value="passport">Passport</option>
+      <option value="driving">Driving License</option>
+    </select>
+  </div>
+
+  <div class="reg-form-group">
+    <label for="idUpload" class="reg-form-label">Upload ID Document <span class="reg-form-required">*</span></label>
+    <input type="file" id="idUpload" name="idUpload" class="reg-form-input" accept=".pdf,.jpg,.jpeg,.png" required />
+    <div class="reg-form-note">Accepted formats: PDF, JPG, PNG. Max size: 2MB.</div>
+  </div>
+
+  <div class="reg-form-button-container">
+    <button type="button" class="reg-form-btn-back" id="backToStep1">
+      &lt; Back
+    </button>
+    <button type="button" class="reg-form-btn-next" id="nextToStep3">
+      Next: Confirmation &gt;
+    </button>
+  </div>
+</div>
+
+
+
+ <div class="reg-form-step-section" data-step="3" style="display: none;">
+    <h3>Confirmation</h3>
+    <p>Review your details before submitting.</p>
+    <div class="reg-form-button-container">
+      <button type="button" class="reg-form-btn-next" id="backToStep2">
+        &lt; Back
+      </button>
+      <button type="submit" class="reg-form-btn-next">
+        Submit
+      </button>
+    </div>
+  </div>
+
+  </form>
+</div>
+    
+
+<footer class="site-footer">
+    <div class="footer-top">
+
+     <a href="index.html" class="footer-link-wrapper">
+      <div class="footer-col">
+        <div class="logo">
+        🏛️ <div class="logo-text">
+          <strong>Gov Schemes Portal</strong><br />
+        </div>
+      </div>
+        <p>Your one-stop platform<br> for government welfare<br> schemes and subsidies.</p>
+        <div class="social-icons">
+  <a href="#"><i class="fab fa-facebook-f"></i></a>
+  <a href="#"><i class="fab fa-twitter"></i></a>
+  <a href="#"><i class="fab fa-youtube"></i></a>
+  <a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+      </div>
+     </a>
+
+      <!-- Column 2 -->
+     <a href="index.html" class="footer-link-wrapper">
+  <div class="footer-col">
+    <h4>Quick Links</h4>
+    <ul>
+      <li>Home</li>
+      <li>All Schemes</li>
+      <li>Eligibility Checker</li>
+      <li>Application Status</li>
+      <li>News & Updates</li>
+    </ul>
+  </div>
+</a>
+
+     <a href="index.html" class="footer-link-wrapper">
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li>Help & FAQs</li>
+          <li>Document Guidelines</li>
+          <li>Application Process</li>
+          <li>Terms & Conditions</li>
+          <li>Privacy Policy</li>
+        </ul>
+      </div>
+     </a>
+
+     <a href="contact.html" class="footer-link-wrapper">
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+         <li><i class="fas fa-map-marker-alt"></i> 123 Government Avenue, Capital City</li>
+<li><i class="fas fa-phone"></i> 1800-123-4567</li>
+<li><i class="fas fa-envelope"></i> help@govschemes.gov</li>
+<li><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </a>
+
+    <hr>
+
+    <div class="footer-bottom">
+      <p>© 2025 Government Schemes Portal. All rights reserved.</p>
+      <p>This is an official government website. All information provided is subject to verification.</p>
+      <div class="footer-links">
+        <a href="#">Accessibility</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script >
+
+     
+  const steps = document.querySelectorAll('.reg-form-step');
+  const underlines = document.querySelectorAll('.reg-form-underline');
+  const sections = document.querySelectorAll('.reg-form-step-section');
+
+  let currentStep = 1;
+
+  // Show the correct step
+  function showStep(stepNumber) {
+    sections.forEach(section => {
+      section.style.display = section.dataset.step == stepNumber ? 'block' : 'none';
+    });
+
+    steps.forEach((stepEl, index) => {
+      const stepIdx = index + 1;
+      if (stepIdx === stepNumber) {
+        stepEl.classList.add('active');
+        stepEl.classList.remove('inactive');
+        underlines[index].classList.add('active');
+        underlines[index].classList.remove('inactive');
+      } else {
+        stepEl.classList.remove('active');
+        stepEl.classList.add('inactive');
+        underlines[index].classList.remove('active');
+        underlines[index].classList.add('inactive');
+      }
+    });
+
+    currentStep = stepNumber;
+  }
+
+  // Navigation buttons
+  document.getElementById('nextToStep2').addEventListener('click', () => {
+    // Optionally validate step 1 fields
+    const step1Fields = document.querySelectorAll('[data-step="1"] input, [data-step="1"] select, [data-step="1"] textarea');
+    for (let field of step1Fields) {
+      if (!field.checkValidity()) {
+        field.reportValidity();
+        return;
+      }
+    }
+    showStep(2);
+  });
+
+  document.getElementById('backToStep1').addEventListener('click', () => {
+    showStep(1);
+  });
+
+  document.getElementById('nextToStep3').addEventListener('click', () => {
+    // Optionally validate step 2 fields here
+    showStep(3);
+  });
+
+  document.getElementById('backToStep2').addEventListener('click', () => {
+    showStep(2);
+  });
+
+  // Initialize the form to start at Step 1
+  showStep(1);
+
+
+  </script>
+</body>
+</html>
